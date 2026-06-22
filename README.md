@@ -19,7 +19,7 @@ A full-stack Instagram-inspired social media platform with both a web and mobile
 
 ## Architecture
 - **Backend** — Django REST Framework API
-- **Web Frontend** — Django templates
+- **Web Frontend** — Django templates 
 - **Mobile App** — React Native (iOS & Android)
 
 ## Run Locally (Web)
