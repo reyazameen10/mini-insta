@@ -1,6 +1,6 @@
 # Mini Insta
 
-A full-stack Instagram-inspired social media platform with both a web and mobile app. Built as part of CS412 @ Boston University.
+A full-stack Instagram-inspired social media platform with both a web and mobile app. Built as part of CS412 Cclass @ Boston University.
 
 ## Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
